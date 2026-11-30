@@ -1,0 +1,7 @@
+True
+True
+False
+Atlas swiata
+True
+True
+1
