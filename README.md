@@ -10,7 +10,6 @@ Pracujecie nad własną grą zespołu. To repo zawiera instrukcje i małe przyk�
 | [1.brief.md](1.brief.md) | Przeczytaj najpierw. Cel, wymagania, role dla 2 i 3 osób, próby i dodatki. |
 | [2.tech.md](2.tech.md) | Wyjaśnienia, działające małe przykłady, kontrakty i polecenia. |
 | [3.walk.md](3.walk.md) | To samo zadanie rozbite na krótkie kroki z kontrolą wyniku. |
-| [0.nauczyciel.md](0.nauczyciel.md) | Plan lekcji, pytania z odpowiedziami, typowe trudności i odbiór. |
 | [WERYFIKACJA.md](WERYFIKACJA.md) | Zakres rzeczywiście wykonanych kontroli materiałów. |
 
 - Czas: **5 lekcji**. Zespoły: **2 lub 3 osoby**. Środowisko: C# / .NET 10, VS Code.
